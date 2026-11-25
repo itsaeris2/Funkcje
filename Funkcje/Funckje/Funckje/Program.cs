@@ -4,12 +4,8 @@ int wybor = Parsein("Podaj wybór:");
     switch (wybor)
     {
         case 1:
-        int n = Parsein("Podaj n:");
-        if (n >= 0 && n <= 12)
-            Console.WriteLine(silnia(n));
-        else
-            Console.WriteLine("Błędna liczba");
-        break;
+        int n = Parsein("Podaj n:");
+        Console.WriteLine(silnia(n));
 
     case 2:
         Console.WriteLine(poleprostokata(Parsein("Podaj a:"), Parsein("Podaj b:")));
